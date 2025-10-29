@@ -1,0 +1,90 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Product Sans', sans-serif;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 250px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.search-box button {
+  font-size: 1em;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  background-color: rgb(60, 187, 230);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-box button:hover {
+  background-color: rgb(14, 105, 14);
+}
+
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.book {
+  background-color: white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.book img {
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.book h4 {
+  font-size: 1em;
+  margin: 10px 0 5px;
+  color: black;
+}
+
+.book p {
+  font-size: 14px;
+  color: gray;
+}
+
+.message {
+  text-align: center;
+  font-size: 1.2em;
+}
+
+.error {
+  color: red;
+}
